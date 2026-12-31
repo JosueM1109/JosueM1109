@@ -13,7 +13,7 @@ I build iPhone apps and full-stack web software, usually from the first screen t
 
 - **[Stu.Do](https://apps.apple.com/us/app/stu-do/id6766994292)**: a student planner that works offline, live on the App Store. React Native, Expo, TypeScript, Supabase.
 - **[LYVR](https://info.lyvrapp.com)**: I lead iOS development for an airport layover planner.
-- **[Blackwell](https://www.josuemendives.com/#projects)**: an assistant that runs all day on a Mac mini and asks for Face ID before it does anything risky. Swift, Node.js, Python.
+- **[Project Blackwell](https://www.josuemendives.com/#projects)**: an assistant that runs all day on a Mac mini and asks for Face ID before it does anything risky. Swift, Node.js, Python.
 
 **Open source**
 
